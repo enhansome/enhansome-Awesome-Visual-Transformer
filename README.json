@@ -21,7 +21,7 @@
                 "open_issues": 445,
                 "owner": "facebookresearch",
                 "repo": "SlowFast",
-                "stars": 7452,
+                "stars": 7453,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -42,7 +42,7 @@
                 "open_issues": 81,
                 "owner": "JingyunLiang",
                 "repo": "SwinIR",
-                "stars": 5637,
+                "stars": 5638,
                 "topics": [
                   "compression-artifact-reduction",
                   "deblocking",
@@ -223,7 +223,7 @@
                 "open_issues": 38,
                 "owner": "isl-org",
                 "repo": "DPT",
-                "stars": 2327,
+                "stars": 2326,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -390,7 +390,7 @@
                 "open_issues": 49,
                 "owner": "ZhendongWang6",
                 "repo": "Uformer",
-                "stars": 950,
+                "stars": 949,
                 "topics": [
                   "deep-learning",
                   "image-deblurring",
@@ -1202,7 +1202,7 @@
                 "open_issues": 17,
                 "owner": "yihuacheng",
                 "repo": "GazeTR",
-                "stars": 152,
+                "stars": 151,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -2087,7 +2087,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16082,
+                "stars": 16081,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -2916,7 +2916,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16082,
+                "stars": 16081,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -3078,7 +3078,7 @@
                 "open_issues": 21,
                 "owner": "rstrudel",
                 "repo": "segmenter",
-                "stars": 906,
+                "stars": 907,
                 "topics": [
                   "segmentation",
                   "transformer"
@@ -3222,7 +3222,7 @@
                 "open_issues": 2,
                 "owner": "Huage001",
                 "repo": "PaintTransformer",
-                "stars": 529,
+                "stars": 528,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -4127,7 +4127,7 @@
                 "open_issues": 24,
                 "owner": "cmhungsteve",
                 "repo": "Awesome-Transformer-Attention",
-                "stars": 5046,
+                "stars": 5047,
                 "topics": [
                   "attention-mechanism",
                   "attention-mechanisms",
@@ -4161,7 +4161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:54:03.704Z",
+    "last_updated": "2026-11-28T20:51:10.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some papers about transformer with vision. Awesome Transformer with Computer Vision (CV)",
@@ -4173,7 +4173,7 @@
       "open_issues": 4,
       "owner": "dk-liang",
       "repo": "Awesome-Visual-Transformer",
-      "stars": 3590,
+      "stars": 3589,
       "topics": [
         "detr",
         "transformer",
