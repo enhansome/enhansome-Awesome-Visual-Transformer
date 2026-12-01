@@ -42,7 +42,7 @@
                 "open_issues": 81,
                 "owner": "JingyunLiang",
                 "repo": "SwinIR",
-                "stars": 5638,
+                "stars": 5641,
                 "topics": [
                   "compression-artifact-reduction",
                   "deblocking",
@@ -101,7 +101,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3848,
+                "stars": 3850,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -177,7 +177,7 @@
                 "open_issues": 154,
                 "owner": "IDEA-Research",
                 "repo": "DINO",
-                "stars": 2867,
+                "stars": 2868,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -244,7 +244,7 @@
                 "open_issues": 52,
                 "owner": "MCG-NJU",
                 "repo": "VideoMAE",
-                "stars": 1820,
+                "stars": 1818,
                 "topics": [
                   "action-recognition",
                   "mae",
@@ -305,7 +305,7 @@
                 "open_issues": 73,
                 "owner": "SwinTransformer",
                 "repo": "Video-Swin-Transformer",
-                "stars": 1671,
+                "stars": 1670,
                 "topics": [
                   "swin-transformer",
                   "video-recognition"
@@ -440,7 +440,7 @@
                 "open_issues": 33,
                 "owner": "megvii-research",
                 "repo": "MOTR",
-                "stars": 816,
+                "stars": 817,
                 "topics": [
                   "end-to-end",
                   "multi-object-tracking",
@@ -1592,7 +1592,7 @@
                 "open_issues": 0,
                 "owner": "szq0214",
                 "repo": "SReT",
-                "stars": 67,
+                "stars": 68,
                 "topics": [
                   "efficient-neural-networks",
                   "efficient-transformers",
@@ -1985,7 +1985,7 @@
                 "open_issues": 54,
                 "owner": "botaoye",
                 "repo": "OSTrack",
-                "stars": 708,
+                "stars": 709,
                 "topics": [
                   "tracking",
                   "transformer"
@@ -2138,7 +2138,7 @@
                 "open_issues": 56,
                 "owner": "swz30",
                 "repo": "Restormer",
-                "stars": 2687,
+                "stars": 2688,
                 "topics": [
                   "cvpr2022",
                   "defocus-deblurring",
@@ -2634,7 +2634,7 @@
                 "open_issues": 15,
                 "owner": "Sense-X",
                 "repo": "UniFormer",
-                "stars": 914,
+                "stars": 913,
                 "topics": [
                   "image-classification",
                   "object-detection",
@@ -2782,7 +2782,7 @@
                 "open_issues": 94,
                 "owner": "huawei-noah",
                 "repo": "noah-research",
-                "stars": 1017,
+                "stars": 1016,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3057,7 +3057,7 @@
                 "open_issues": 39,
                 "owner": "damo-cv",
                 "repo": "TransReID",
-                "stars": 1072,
+                "stars": 1071,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -4161,7 +4161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:14:36.500Z",
+    "last_updated": "2026-12-01T03:44:53.861Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some papers about transformer with vision. Awesome Transformer with Computer Vision (CV)",
@@ -4173,7 +4173,7 @@
       "open_issues": 4,
       "owner": "dk-liang",
       "repo": "Awesome-Visual-Transformer",
-      "stars": 3589,
+      "stars": 3590,
       "topics": [
         "detr",
         "transformer",
