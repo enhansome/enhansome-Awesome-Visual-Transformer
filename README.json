@@ -21,7 +21,7 @@
                 "open_issues": 445,
                 "owner": "facebookresearch",
                 "repo": "SlowFast",
-                "stars": 7453,
+                "stars": 7454,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -42,7 +42,7 @@
                 "open_issues": 81,
                 "owner": "JingyunLiang",
                 "repo": "SwinIR",
-                "stars": 5641,
+                "stars": 5642,
                 "topics": [
                   "compression-artifact-reduction",
                   "deblocking",
@@ -101,7 +101,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3850,
+                "stars": 3851,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -130,7 +130,7 @@
                 "open_issues": 110,
                 "owner": "NVlabs",
                 "repo": "SegFormer",
-                "stars": 3724,
+                "stars": 3727,
                 "topics": [
                   "ade20k",
                   "cityscapes",
@@ -244,7 +244,7 @@
                 "open_issues": 52,
                 "owner": "MCG-NJU",
                 "repo": "VideoMAE",
-                "stars": 1818,
+                "stars": 1820,
                 "topics": [
                   "action-recognition",
                   "mae",
@@ -347,10 +347,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-25T12:42:30Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "drprojects",
                 "repo": "superpoint_transformer",
-                "stars": 1071,
+                "stars": 1073,
                 "topics": [
                   "3d",
                   "3dv2024",
@@ -370,35 +370,6 @@
                   "semantic-segmentation",
                   "superpoint",
                   "transformer"
-                ]
-              },
-              "first_seen": "2026-08-28T22:59:42.163Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[Uformer] Uformer: A General U-Shaped Transformer for Image Restoration [paper",
-              "description": "ZhendongWang6/Uformer",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[CVPR 2022] Official implementation of the paper \"Uformer: A General U-Shaped Transformer for Image Restoration\".",
-                "homepage": null,
-                "id": 373423349,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2025-03-21T08:08:03Z",
-                "open_issues": 49,
-                "owner": "ZhendongWang6",
-                "repo": "Uformer",
-                "stars": 949,
-                "topics": [
-                  "deep-learning",
-                  "image-deblurring",
-                  "image-demoireing",
-                  "image-denoising",
-                  "image-deraining",
-                  "image-restoration",
-                  "pytorch"
                 ]
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -426,6 +397,35 @@
             },
             {
               "node_type": "item",
+              "title": "[Uformer] Uformer: A General U-Shaped Transformer for Image Restoration [paper",
+              "description": "ZhendongWang6/Uformer",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[CVPR 2022] Official implementation of the paper \"Uformer: A General U-Shaped Transformer for Image Restoration\".",
+                "homepage": null,
+                "id": 373423349,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2025-03-21T08:08:03Z",
+                "open_issues": 49,
+                "owner": "ZhendongWang6",
+                "repo": "Uformer",
+                "stars": 948,
+                "topics": [
+                  "deep-learning",
+                  "image-deblurring",
+                  "image-demoireing",
+                  "image-denoising",
+                  "image-deraining",
+                  "image-restoration",
+                  "pytorch"
+                ]
+              },
+              "first_seen": "2026-08-28T22:59:42.163Z"
+            },
+            {
+              "node_type": "item",
               "title": "[MOTR] MOTR: End-to-End Multiple-Object Tracking with TRansformer [paper",
               "description": "megvii-research/MOTR",
               "children": [],
@@ -440,7 +440,7 @@
                 "open_issues": 33,
                 "owner": "megvii-research",
                 "repo": "MOTR",
-                "stars": 817,
+                "stars": 818,
                 "topics": [
                   "end-to-end",
                   "multi-object-tracking",
@@ -942,27 +942,6 @@
             },
             {
               "node_type": "item",
-              "title": "Group-Free 3D Object Detection via Transformers [paper",
-              "description": "zeliu98/Group-Free-3D",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Group-Free 3D Object Detection via Transformers",
-                "homepage": null,
-                "id": 353704431,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2021-06-02T06:17:45Z",
-                "open_issues": 16,
-                "owner": "zeliu98",
-                "repo": "Group-Free-3D",
-                "stars": 256,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T22:59:42.163Z"
-            },
-            {
-              "node_type": "item",
               "title": "BatchFormer: Learning to Explore Sample Relationships for Robust Representation Learning [paper",
               "description": "zhihou7/BatchFormer",
               "children": [],
@@ -977,7 +956,7 @@
                 "open_issues": 13,
                 "owner": "zhihou7",
                 "repo": "BatchFormer",
-                "stars": 254,
+                "stars": 255,
                 "topics": [
                   "contrastive-learning",
                   "cvpr2022",
@@ -988,6 +967,27 @@
                   "representation-learning",
                   "zero-shot-learning"
                 ]
+              },
+              "first_seen": "2026-08-28T22:59:42.163Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Group-Free 3D Object Detection via Transformers [paper",
+              "description": "zeliu98/Group-Free-3D",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Group-Free 3D Object Detection via Transformers",
+                "homepage": null,
+                "id": 353704431,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2021-06-02T06:17:45Z",
+                "open_issues": 16,
+                "owner": "zeliu98",
+                "repo": "Group-Free-3D",
+                "stars": 255,
+                "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
             },
@@ -2087,7 +2087,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16083,
+                "stars": 16085,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -2138,7 +2138,7 @@
                 "open_issues": 56,
                 "owner": "swz30",
                 "repo": "Restormer",
-                "stars": 2688,
+                "stars": 2689,
                 "topics": [
                   "cvpr2022",
                   "defocus-deblurring",
@@ -2916,7 +2916,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16083,
+                "stars": 16085,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -3057,7 +3057,7 @@
                 "open_issues": 39,
                 "owner": "damo-cv",
                 "repo": "TransReID",
-                "stars": 1071,
+                "stars": 1072,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3222,7 +3222,7 @@
                 "open_issues": 2,
                 "owner": "Huage001",
                 "repo": "PaintTransformer",
-                "stars": 528,
+                "stars": 529,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3760,7 +3760,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12787,
+                "stars": 12788,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -4161,7 +4161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:44:53.861Z",
+    "last_updated": "2026-12-02T11:42:54.799Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some papers about transformer with vision. Awesome Transformer with Computer Vision (CV)",
