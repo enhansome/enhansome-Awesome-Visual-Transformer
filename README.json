@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-03-16T11:07:10Z",
-                "open_issues": 445,
+                "open_issues": 451,
                 "owner": "facebookresearch",
                 "repo": "SlowFast",
-                "stars": 7454,
+                "stars": 7456,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -42,7 +42,7 @@
                 "open_issues": 81,
                 "owner": "JingyunLiang",
                 "repo": "SwinIR",
-                "stars": 5642,
+                "stars": 5662,
                 "topics": [
                   "compression-artifact-reduction",
                   "deblocking",
@@ -80,7 +80,7 @@
                 "open_issues": 20,
                 "owner": "facebookresearch",
                 "repo": "deit",
-                "stars": 4345,
+                "stars": 4339,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -97,11 +97,11 @@
                 "id": 385275507,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-31T15:53:13Z",
-                "open_issues": 314,
+                "last_commit": "2026-12-23T07:43:02Z",
+                "open_issues": 316,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3851,
+                "stars": 3856,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -130,7 +130,7 @@
                 "open_issues": 110,
                 "owner": "NVlabs",
                 "repo": "SegFormer",
-                "stars": 3727,
+                "stars": 3757,
                 "topics": [
                   "ade20k",
                   "cityscapes",
@@ -156,7 +156,7 @@
                 "open_issues": 139,
                 "owner": "Beckschen",
                 "repo": "TransUNet",
-                "stars": 3251,
+                "stars": 3255,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -177,7 +177,7 @@
                 "open_issues": 154,
                 "owner": "IDEA-Research",
                 "repo": "DINO",
-                "stars": 2868,
+                "stars": 2873,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -202,7 +202,7 @@
                 "open_issues": 94,
                 "owner": "HuCaoFighting",
                 "repo": "Swin-Unet",
-                "stars": 2424,
+                "stars": 2429,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -244,7 +244,7 @@
                 "open_issues": 52,
                 "owner": "MCG-NJU",
                 "repo": "VideoMAE",
-                "stars": 1820,
+                "stars": 1823,
                 "topics": [
                   "action-recognition",
                   "mae",
@@ -305,7 +305,7 @@
                 "open_issues": 73,
                 "owner": "SwinTransformer",
                 "repo": "Video-Swin-Transformer",
-                "stars": 1670,
+                "stars": 1669,
                 "topics": [
                   "swin-transformer",
                   "video-recognition"
@@ -329,7 +329,7 @@
                 "open_issues": 9,
                 "owner": "facebookresearch",
                 "repo": "MaskFormer",
-                "stars": 1457,
+                "stars": 1458,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -350,7 +350,7 @@
                 "open_issues": 5,
                 "owner": "drprojects",
                 "repo": "superpoint_transformer",
-                "stars": 1073,
+                "stars": 1084,
                 "topics": [
                   "3d",
                   "3dv2024",
@@ -390,7 +390,7 @@
                 "open_issues": 29,
                 "owner": "sail-sg",
                 "repo": "volo",
-                "stars": 948,
+                "stars": 947,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -411,7 +411,7 @@
                 "open_issues": 49,
                 "owner": "ZhendongWang6",
                 "repo": "Uformer",
-                "stars": 948,
+                "stars": 946,
                 "topics": [
                   "deep-learning",
                   "image-deblurring",
@@ -466,7 +466,7 @@
                 "open_issues": 13,
                 "owner": "facebookresearch",
                 "repo": "xcit",
-                "stars": 681,
+                "stars": 680,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -487,7 +487,7 @@
                 "open_issues": 17,
                 "owner": "SwinTransformer",
                 "repo": "Transformer-SSL",
-                "stars": 673,
+                "stars": 672,
                 "topics": [
                   "self-supervised-learning",
                   "swin-transformer",
@@ -512,7 +512,7 @@
                 "open_issues": 23,
                 "owner": "PeizeSun",
                 "repo": "TransTrack",
-                "stars": 672,
+                "stars": 670,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -558,7 +558,7 @@
                 "open_issues": 28,
                 "owner": "IDEA-Research",
                 "repo": "DAB-DETR",
-                "stars": 587,
+                "stars": 588,
                 "topics": [
                   "dab-detr",
                   "detection",
@@ -605,7 +605,7 @@
                 "open_issues": 18,
                 "owner": "microsoft",
                 "repo": "Focal-Transformer",
-                "stars": 560,
+                "stars": 559,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -626,7 +626,7 @@
                 "open_issues": 13,
                 "owner": "microsoft",
                 "repo": "StyleSwin",
-                "stars": 541,
+                "stars": 538,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -658,7 +658,7 @@
                 "open_issues": 17,
                 "owner": "JDAI-CV",
                 "repo": "CoTNet",
-                "stars": 539,
+                "stars": 535,
                 "topics": [
                   "contextual-transformer",
                   "cotnet",
@@ -690,7 +690,7 @@
                 "open_issues": 18,
                 "owner": "researchmm",
                 "repo": "AOT-GAN-for-Inpainting",
-                "stars": 532,
+                "stars": 534,
                 "topics": [
                   "codebase",
                   "high-resolution",
@@ -737,38 +737,11 @@
                 "open_issues": 38,
                 "owner": "Rubics-Xuan",
                 "repo": "TransBTS",
-                "stars": 454,
+                "stars": 455,
                 "topics": [
                   "medical-image-segmentation",
                   "pytorch",
                   "transformer"
-                ]
-              },
-              "first_seen": "2026-08-28T22:59:42.163Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[Meta-DETR] Meta-DETR: Few-Shot Object Detection via Unified Image-Level Meta-Learning [paper",
-              "description": "ZhangGongjie/Meta-DETR",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[T-PAMI  2022]  Meta-DETR for Few-Shot Object Detection: Official PyTorch Implementation",
-                "homepage": null,
-                "id": 350280075,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2022-08-21T08:09:08Z",
-                "open_issues": 58,
-                "owner": "ZhangGongjie",
-                "repo": "Meta-DETR",
-                "stars": 436,
-                "topics": [
-                  "computer-vision",
-                  "few-shot-object-detection",
-                  "meta-learning",
-                  "object-detection",
-                  "pytorch"
                 ]
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -789,7 +762,7 @@
                 "open_issues": 7,
                 "owner": "zihangJiang",
                 "repo": "TokenLabeling",
-                "stars": 435,
+                "stars": 434,
                 "topics": [
                   "imagenet",
                   "lv-vit",
@@ -797,6 +770,33 @@
                   "segmentation",
                   "transformer",
                   "vision"
+                ]
+              },
+              "first_seen": "2026-08-28T22:59:42.163Z"
+            },
+            {
+              "node_type": "item",
+              "title": "[Meta-DETR] Meta-DETR: Few-Shot Object Detection via Unified Image-Level Meta-Learning [paper",
+              "description": "ZhangGongjie/Meta-DETR",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[T-PAMI  2022]  Meta-DETR for Few-Shot Object Detection: Official PyTorch Implementation",
+                "homepage": null,
+                "id": 350280075,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2022-08-21T08:09:08Z",
+                "open_issues": 58,
+                "owner": "ZhangGongjie",
+                "repo": "Meta-DETR",
+                "stars": 434,
+                "topics": [
+                  "computer-vision",
+                  "few-shot-object-detection",
+                  "meta-learning",
+                  "object-detection",
+                  "pytorch"
                 ]
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -880,7 +880,7 @@
                 "open_issues": 12,
                 "owner": "wofmanaf",
                 "repo": "ResT",
-                "stars": 292,
+                "stars": 291,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -1007,7 +1007,7 @@
                 "open_issues": 31,
                 "owner": "SJTU-LuHe",
                 "repo": "TransVOD",
-                "stars": 250,
+                "stars": 249,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -1275,7 +1275,7 @@
                 "open_issues": 0,
                 "owner": "junyongyou",
                 "repo": "triq",
-                "stars": 138,
+                "stars": 137,
                 "topics": [
                   "image-quality-assessment"
                 ]
@@ -1319,7 +1319,7 @@
                 "open_issues": 1,
                 "owner": "dk-liang",
                 "repo": "TransCrowd",
-                "stars": 115,
+                "stars": 114,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -1376,27 +1376,6 @@
             },
             {
               "node_type": "item",
-              "title": "Shuffle Transformer: Rethinking Spatial Shuffle for Vision Transformer [paper",
-              "description": "mulinmeng/Shuffle-Transformer",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 379888915,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2022-04-27T05:51:26Z",
-                "open_issues": 4,
-                "owner": "mulinmeng",
-                "repo": "Shuffle-Transformer",
-                "stars": 98,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T22:59:42.163Z"
-            },
-            {
-              "node_type": "item",
               "title": "[ConTNet] ConTNet: Why not use convolution and transformer at the same time? [paper",
               "description": "yan-hao-tian/ConTNet",
               "children": [],
@@ -1418,6 +1397,27 @@
                   "imagenet",
                   "transformer"
                 ]
+              },
+              "first_seen": "2026-08-28T22:59:42.163Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Shuffle Transformer: Rethinking Spatial Shuffle for Vision Transformer [paper",
+              "description": "mulinmeng/Shuffle-Transformer",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 379888915,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2022-04-27T05:51:26Z",
+                "open_issues": 4,
+                "owner": "mulinmeng",
+                "repo": "Shuffle-Transformer",
+                "stars": 97,
+                "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
             },
@@ -1542,7 +1542,7 @@
                 "open_issues": 0,
                 "owner": "bwittmann",
                 "repo": "transoar",
-                "stars": 72,
+                "stars": 71,
                 "topics": [
                   "3d-detection",
                   "deep-learning",
@@ -1754,27 +1754,6 @@
             },
             {
               "node_type": "item",
-              "title": "Glance-and-Gaze Vision Transformer [paper",
-              "description": "yucornetto/GG-Transformer",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Code and models for the paper Glance-and-Gaze Vision Transformer",
-                "homepage": null,
-                "id": 374452348,
-                "language": null,
-                "license": "MIT",
-                "last_commit": "2021-06-07T01:05:01Z",
-                "open_issues": 1,
-                "owner": "yucornetto",
-                "repo": "GG-Transformer",
-                "stars": 28,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T22:59:42.163Z"
-            },
-            {
-              "node_type": "item",
               "title": "[GSRTR] Grounded Situation Recognition with Transformers [paper",
               "description": "jhcho99/GSRTR",
               "children": [],
@@ -1817,6 +1796,27 @@
                 "open_issues": 1,
                 "owner": "razvancaramalau",
                 "repo": "Visual-Transformer-for-Task-aware-Active-Learning",
+                "stars": 27,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T22:59:42.163Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Glance-and-Gaze Vision Transformer [paper",
+              "description": "yucornetto/GG-Transformer",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code and models for the paper Glance-and-Gaze Vision Transformer",
+                "homepage": null,
+                "id": 374452348,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2021-06-07T01:05:01Z",
+                "open_issues": 0,
+                "owner": "yucornetto",
+                "repo": "GG-Transformer",
                 "stars": 27,
                 "topics": []
               },
@@ -1929,7 +1929,7 @@
                 "open_issues": 34,
                 "owner": "microsoft",
                 "repo": "Cream",
-                "stars": 1843,
+                "stars": 1840,
                 "topics": [
                   "automl",
                   "efficiency",
@@ -1958,7 +1958,7 @@
                 "open_issues": 23,
                 "owner": "MasterBin-IIAU",
                 "repo": "Unicorn",
-                "stars": 950,
+                "stars": 948,
                 "topics": [
                   "multi-object-tracking-segmentation",
                   "multiple-object-tracking",
@@ -1985,7 +1985,7 @@
                 "open_issues": 54,
                 "owner": "botaoye",
                 "repo": "OSTrack",
-                "stars": 709,
+                "stars": 712,
                 "topics": [
                   "tracking",
                   "transformer"
@@ -2087,7 +2087,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16085,
+                "stars": 16072,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -2117,7 +2117,7 @@
                 "open_issues": 133,
                 "owner": "facebookresearch",
                 "repo": "mae",
-                "stars": 8362,
+                "stars": 8357,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -2135,10 +2135,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-10-23T13:41:29Z",
-                "open_issues": 56,
+                "open_issues": 55,
                 "owner": "swz30",
                 "repo": "Restormer",
-                "stars": 2689,
+                "stars": 2706,
                 "topics": [
                   "cvpr2022",
                   "defocus-deblurring",
@@ -2171,7 +2171,7 @@
                 "open_issues": 34,
                 "owner": "microsoft",
                 "repo": "Cream",
-                "stars": 1843,
+                "stars": 1840,
                 "topics": [
                   "automl",
                   "efficiency",
@@ -2266,7 +2266,7 @@
                 "open_issues": 14,
                 "owner": "youngwanLEE",
                 "repo": "MPViT",
-                "stars": 388,
+                "stars": 387,
                 "topics": [
                   "detectron2",
                   "mmsegmentation",
@@ -2291,7 +2291,7 @@
                 "open_issues": 29,
                 "owner": "MengyangPu",
                 "repo": "EDTER",
-                "stars": 325,
+                "stars": 327,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -2343,7 +2343,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2021-12-17T13:43:16Z",
-                "open_issues": 23,
+                "open_issues": 22,
                 "owner": "OliverRensu",
                 "repo": "Shunted-Transformer",
                 "stars": 218,
@@ -2661,7 +2661,7 @@
                 "open_issues": 28,
                 "owner": "IDEA-Research",
                 "repo": "DAB-DETR",
-                "stars": 587,
+                "stars": 588,
                 "topics": [
                   "dab-detr",
                   "detection",
@@ -2750,7 +2750,7 @@
                 "open_issues": 95,
                 "owner": "huawei-noah",
                 "repo": "Efficient-AI-Backbones",
-                "stars": 4432,
+                "stars": 4433,
                 "topics": [
                   "convolutional-neural-networks",
                   "efficient-inference",
@@ -2782,7 +2782,7 @@
                 "open_issues": 94,
                 "owner": "huawei-noah",
                 "repo": "noah-research",
-                "stars": 1016,
+                "stars": 1020,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -2800,10 +2800,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2022-05-04T07:21:54Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "hustvl",
                 "repo": "YOLOS",
-                "stars": 902,
+                "stars": 901,
                 "topics": [
                   "computer-vision",
                   "object-detection",
@@ -2829,7 +2829,7 @@
                 "open_issues": 47,
                 "owner": "jayleicn",
                 "repo": "moment_detr",
-                "stars": 359,
+                "stars": 358,
                 "topics": [
                   "pytorch",
                   "video-retrieval"
@@ -2916,7 +2916,7 @@
                 "open_issues": 202,
                 "owner": "microsoft",
                 "repo": "Swin-Transformer",
-                "stars": 16085,
+                "stars": 16072,
                 "topics": [
                   "ade20k",
                   "image-classification",
@@ -2946,7 +2946,7 @@
                 "open_issues": 41,
                 "owner": "whai362",
                 "repo": "PVT",
-                "stars": 1908,
+                "stars": 1907,
                 "topics": [
                   "backbone",
                   "detection",
@@ -2974,7 +2974,7 @@
                 "open_issues": 34,
                 "owner": "microsoft",
                 "repo": "Cream",
-                "stars": 1843,
+                "stars": 1840,
                 "topics": [
                   "automl",
                   "efficiency",
@@ -3003,7 +3003,7 @@
                 "open_issues": 34,
                 "owner": "microsoft",
                 "repo": "Cream",
-                "stars": 1843,
+                "stars": 1840,
                 "topics": [
                   "automl",
                   "efficiency",
@@ -3032,7 +3032,7 @@
                 "open_issues": 24,
                 "owner": "yitu-opensource",
                 "repo": "T2T-ViT",
-                "stars": 1194,
+                "stars": 1193,
                 "topics": [
                   "t2t-transformer",
                   "vision-transformer",
@@ -3057,7 +3057,7 @@
                 "open_issues": 39,
                 "owner": "damo-cv",
                 "repo": "TransReID",
-                "stars": 1072,
+                "stars": 1074,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3102,7 +3102,7 @@
                 "open_issues": 85,
                 "owner": "yuxumin",
                 "repo": "PoinTr",
-                "stars": 877,
+                "stars": 879,
                 "topics": [
                   "3dvision",
                   "computer-vision",
@@ -3151,7 +3151,7 @@
                 "open_issues": 70,
                 "owner": "researchmm",
                 "repo": "Stark",
-                "stars": 714,
+                "stars": 715,
                 "topics": [
                   "transformer"
                 ]
@@ -3174,7 +3174,7 @@
                 "open_issues": 43,
                 "owner": "mli0603",
                 "repo": "stereo-transformer",
-                "stars": 705,
+                "stars": 704,
                 "topics": [
                   "pytorch",
                   "stereo-depth-estimation",
@@ -3222,7 +3222,7 @@
                 "open_issues": 2,
                 "owner": "Huage001",
                 "repo": "PaintTransformer",
-                "stars": 529,
+                "stars": 532,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3269,7 +3269,7 @@
                 "open_issues": 16,
                 "owner": "yangsenius",
                 "repo": "TransPose",
-                "stars": 371,
+                "stars": 372,
                 "topics": [
                   "keypoint",
                   "localization",
@@ -3322,7 +3322,7 @@
                 "open_issues": 0,
                 "owner": "naver-ai",
                 "repo": "pit",
-                "stars": 244,
+                "stars": 243,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3620,7 +3620,7 @@
                 "open_issues": 16,
                 "owner": "hila-chefer",
                 "repo": "Transformer-Explainability",
-                "stars": 2020,
+                "stars": 2025,
                 "topics": [
                   "attention-matrix",
                   "attention-visualization",
@@ -3654,7 +3654,7 @@
                 "open_issues": 0,
                 "owner": "autonomousvision",
                 "repo": "transfuser",
-                "stars": 1616,
+                "stars": 1622,
                 "topics": [
                   "autonomous-driving",
                   "imitation-learning",
@@ -3760,7 +3760,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12788,
+                "stars": 12804,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3781,7 +3781,7 @@
                 "open_issues": 177,
                 "owner": "fundamentalvision",
                 "repo": "Deformable-DETR",
-                "stars": 4032,
+                "stars": 4031,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3850,7 +3850,7 @@
                 "open_issues": 0,
                 "owner": "VideoNetworks",
                 "repo": "TokShift-Transformer",
-                "stars": 70,
+                "stars": 69,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3901,7 +3901,7 @@
                 "open_issues": 4,
                 "owner": "yhygao",
                 "repo": "UTNet",
-                "stars": 200,
+                "stars": 199,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -3922,7 +3922,7 @@
                 "open_issues": 1,
                 "owner": "GewelsJI",
                 "repo": "PNS-Net",
-                "stars": 121,
+                "stars": 120,
                 "topics": [
                   "colonoscopy",
                   "polyp",
@@ -4050,7 +4050,7 @@
                 "open_issues": 3,
                 "owner": "chenfengxu714",
                 "repo": "YOGO",
-                "stars": 80,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -4099,7 +4099,7 @@
                 "open_issues": 255,
                 "owner": "facebookresearch",
                 "repo": "detr",
-                "stars": 15349,
+                "stars": 15348,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:59:42.163Z"
@@ -4127,7 +4127,7 @@
                 "open_issues": 24,
                 "owner": "cmhungsteve",
                 "repo": "Awesome-Transformer-Attention",
-                "stars": 5048,
+                "stars": 5053,
                 "topics": [
                   "attention-mechanism",
                   "attention-mechanisms",
@@ -4161,7 +4161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:42:54.799Z",
+    "last_updated": "2027-01-01T20:49:00.554Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some papers about transformer with vision. Awesome Transformer with Computer Vision (CV)",
